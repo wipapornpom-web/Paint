@@ -1,0 +1,3 @@
+const qs=[{i:"🩹 ยางลบ",q:"ใช้ทำอะไร?",a:["ลบภาพ","เติมสี","พิมพ์"],c:0},{i:"🪣 ถังสี",q:"ใช้ทำอะไร?",a:["เติมสี","ลบ","ขยาย"],c:0},{i:"✏️ ดินสอ",q:"ใช้ทำอะไร?",a:["วาดเส้น","ลบ","เลือกสี"],c:0}];
+let n=0,sc=0;function show(){if(n>=qs.length){q.innerHTML=`จบเกม ⭐ ${sc}/${qs.length}`;opts.innerHTML='<button onclick="location.reload()">เล่นอีกครั้ง</button>';return;}let x=qs[n];q.innerHTML=`<h2>${x.i}</h2><p>${x.q}</p>`;opts.innerHTML='';x.a.forEach((t,i)=>{let b=document.createElement('button');b.textContent=t;b.onclick=()=>{if(i==x.c){sc++;s.textContent="✅ ถูกต้อง ⭐";}else s.textContent="❌ ลองใหม่";n++;show();};opts.appendChild(b);});}
+show();
